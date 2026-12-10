@@ -49,8 +49,11 @@ This internship showed me that a well-run docking can still be wrong, and that c
 ## Skills
 
 **Molecular modeling:** GROMACS (AMBER99SB-ILDN, CHARMM36), AutoDock Vina, AutoDock/Flare, PyMOL, VMD, AmberTools/ACPYPE, MCPB.py
+
 **Programming:** Python, R (PCA, HCA, statistical testing), Bash, C++
+
 **Environment:** Linux, Git, LaTeX
+
 **Languages:** French (bilingual), Turkish (bilingual), English (intermediate)
 
 ---
