@@ -1,4 +1,4 @@
-# Feyza Mert
+# Feyza MERT
 
 M2 Bioinformatics student at Nantes Université, specializing in structural bioinformatics.
 
